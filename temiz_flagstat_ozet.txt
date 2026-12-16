@@ -1,0 +1,51 @@
+=== TEMIZ FLAGSTAT: father ===
+2581987 + 0 in total (QC-passed reads + QC-failed reads)
+2581709 + 0 primary
+0 + 0 secondary
+278 + 0 supplementary
+0 + 0 duplicates
+0 + 0 primary duplicates
+2581987 + 0 mapped (100.00% : N/A)
+2581709 + 0 primary mapped (100.00% : N/A)
+2581372 + 0 paired in sequencing
+1290686 + 0 read1
+1290686 + 0 read2
+2581372 + 0 properly paired (100.00% : N/A)
+2581372 + 0 with itself and mate mapped
+0 + 0 singletons (0.00% : N/A)
+0 + 0 with mate mapped to a different chr
+0 + 0 with mate mapped to a different chr (mapQ>=5)
+=== TEMIZ FLAGSTAT: mother ===
+2273930 + 0 in total (QC-passed reads + QC-failed reads)
+2273681 + 0 primary
+0 + 0 secondary
+249 + 0 supplementary
+0 + 0 duplicates
+0 + 0 primary duplicates
+2273930 + 0 mapped (100.00% : N/A)
+2273681 + 0 primary mapped (100.00% : N/A)
+2273376 + 0 paired in sequencing
+1136688 + 0 read1
+1136688 + 0 read2
+2273376 + 0 properly paired (100.00% : N/A)
+2273376 + 0 with itself and mate mapped
+0 + 0 singletons (0.00% : N/A)
+0 + 0 with mate mapped to a different chr
+0 + 0 with mate mapped to a different chr (mapQ>=5)
+=== TEMIZ FLAGSTAT: proband ===
+2850681 + 0 in total (QC-passed reads + QC-failed reads)
+2850339 + 0 primary
+0 + 0 secondary
+342 + 0 supplementary
+0 + 0 duplicates
+0 + 0 primary duplicates
+2850681 + 0 mapped (100.00% : N/A)
+2850339 + 0 primary mapped (100.00% : N/A)
+2849918 + 0 paired in sequencing
+1424959 + 0 read1
+1424959 + 0 read2
+2849918 + 0 properly paired (100.00% : N/A)
+2849918 + 0 with itself and mate mapped
+0 + 0 singletons (0.00% : N/A)
+0 + 0 with mate mapped to a different chr
+0 + 0 with mate mapped to a different chr (mapQ>=5)
