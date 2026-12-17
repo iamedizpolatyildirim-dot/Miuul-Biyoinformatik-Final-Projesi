@@ -10,7 +10,7 @@ Bu projede, otosomal resesif kalıtım modeli izleyen bir aile üçlüsünün (B
 
 ## Analiz İş Akışı
 1. **Kalite Kontrol ve Ön İşleme:** Ham BAM dosyalarına `samtools flagstat` uygulanmış; MAPQ >= 20 ve uygun eşleşme (`-f 2`) filtreleri sonrası `fixmate` ve `markdup -r` adımlarıyla PCR duplikatları temizlenerek indeksleme (`.bai`) yapılmıştır.
-2. **Trio Varyant Çağırma ve Filtreleme:** `bcftools mpileup` ve `bcftools call` ile üç birey için ortak VCF oluşturulmuş; derinlik (`DP >= 10`) ve kalite (`QUAL >= 20`) filtreleri uygulanmıştır.
+2. **Trio Varyant Çağırma ve Filtreleme:** `bcftools mpileup` ve `bcftools call` ile üç birey için ortak VCF oluşturulmuş; derinlik (`DP >= 10`) ve kalite (`QUAL >= 30`) filtreleri uygulanmıştır.
 3. **Kalıtım Modeli (Otosomal Resesif) Filtrelemesi:** Ebeveynlerin heterozigot taşıyıcı (`0/1`), etkilenen çocuğun ise homozigot mutant (`1/1`) olduğu aday varyantlar ayrıştırılmıştır.
 4. **Klinik Önceliklendirme ve IGV Doğrulaması:** Aday varyantlar arasından ***MYOM2*** genindeki `chr8:2048831 A>G` (`p.Asn869Ser`) varyantı belirlenmiş ve IGV üzerinde okuma desteği görsel olarak doğrulanmıştır.
 
